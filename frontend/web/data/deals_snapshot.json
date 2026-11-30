@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:47:20.096464+00:00",
+  "generated_at": "2026-11-30T06:07:40.965530+00:00",
   "missions": [
     {
       "id": 1,
@@ -1054,7 +1054,7 @@
           "amazon_query": "Dyson+V12+Detect+Slim+Cordless+Vacuum",
           "msrp": 729.99,
           "avg_90d_price": 0.0,
-          "current_price": 399.99,
+          "current_price": 598.5,
           "clip_coupon_amount": 0.0,
           "strike_price": 399.99,
           "all_time_low": 0.0,
@@ -1070,15 +1070,15 @@
             429.99,
             399.99,
             449.99,
-            399.99
+            598.5
           ],
           "scout_notes": "30% lighter in handheld mode (2.2 lbs vs 3.3 lbs) and uses a push-button ON/OFF switch so you don't hold a trigger while detailing car seats.",
-          "effective_price": 399.99,
-          "unit_effective_price": 6.67,
-          "discount_pct_off_msrp": 45,
-          "deal_grade_code": "STRIKE",
-          "deal_grade_label": "\u2705 AT STRIKE TARGET (-45%)",
-          "is_below_strike": true,
+          "effective_price": 598.5,
+          "unit_effective_price": 9.97,
+          "discount_pct_off_msrp": 18,
+          "deal_grade_code": "WAIT",
+          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
+          "is_below_strike": false,
           "amazon_url": "https://www.amazon.com/dp/B0B4X3H4MZ?psc=1",
           "product_url": "https://www.amazon.com/dp/B0B4X3H4MZ?psc=1",
           "site_name": "Amazon",
