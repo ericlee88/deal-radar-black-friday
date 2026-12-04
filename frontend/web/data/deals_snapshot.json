@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T07:30:51.685820+00:00",
+  "generated_at": "2026-12-04T20:18:14.464447+00:00",
   "missions": [
     {
       "id": 1,
@@ -1948,7 +1948,7 @@
           "amazon_query": "Ticket+to+Ride+Board+Game",
           "msrp": 49.99,
           "avg_90d_price": 0.0,
-          "current_price": 29.99,
+          "current_price": 44.99,
           "clip_coupon_amount": 0.0,
           "strike_price": 26.99,
           "all_time_low": 0.0,
@@ -1971,12 +1971,12 @@
             37.49,
             29.99,
             37.49,
-            29.99
+            44.99
           ],
           "scout_notes": "Gold-standard family game for 8yo+. Pairs with Cascadia & GraviTrax in the $24\u2013$26 3-for-2 sweet spot.",
-          "effective_price": 29.99,
-          "unit_effective_price": 29.99,
-          "discount_pct_off_msrp": 40,
+          "effective_price": 44.99,
+          "unit_effective_price": 44.99,
+          "discount_pct_off_msrp": 10,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
