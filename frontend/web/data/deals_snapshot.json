@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T05:58:32.187674+00:00",
+  "generated_at": "2026-12-05T15:27:25.186694+00:00",
   "missions": [
     {
       "id": 1,
@@ -1692,7 +1692,7 @@
           "amazon_query": "Glad+ForceFlexPlus+13+Gallon+110+Count",
           "msrp": 20.85,
           "avg_90d_price": 0.0,
-          "current_price": 17.71,
+          "current_price": 18.5,
           "clip_coupon_amount": 0.0,
           "strike_price": 14.5,
           "all_time_low": 0.0,
@@ -1711,12 +1711,12 @@
             19.97,
             18.5,
             28.99,
-            15.05
+            15.72
           ],
           "scout_notes": "5th item in the box\u2014locks in the full 15% Subscribe & Save discount across all items.",
-          "effective_price": 15.05,
+          "effective_price": 15.72,
           "unit_effective_price": 0.14,
-          "discount_pct_off_msrp": 28,
+          "discount_pct_off_msrp": 25,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
