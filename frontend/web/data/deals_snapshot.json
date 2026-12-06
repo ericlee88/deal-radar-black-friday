@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T23:50:30.563184+00:00",
+  "generated_at": "2026-12-06T05:47:37.571217+00:00",
   "missions": [
     {
       "id": 1,
@@ -549,7 +549,7 @@
           "amazon_query": "DeWalt+DCD805D2+OR+DCD798D1+20V+MAX+Brushless+Hammer+Drill+Kit",
           "msrp": 249.0,
           "avg_90d_price": 0.0,
-          "current_price": 289.0,
+          "current_price": 288.99,
           "clip_coupon_amount": 0.0,
           "strike_price": 149.0,
           "all_time_low": 0.0,
@@ -572,11 +572,11 @@
             289.0,
             199.0,
             289.0,
-            289.0
+            288.99
           ],
           "scout_notes": "During Black Friday Week, getting a brand-new brushless XR 1/2\" hammer drill + 2 batteries + charger costs the same as batteries alone! Add a $16 adapter for old 18V tools.",
-          "effective_price": 289.0,
-          "unit_effective_price": 289.0,
+          "effective_price": 288.99,
+          "unit_effective_price": 288.99,
           "discount_pct_off_msrp": -16,
           "deal_grade_code": "TRAP",
           "deal_grade_label": "\u26a0\ufe0f SCALPER / TRAP \u2014 DO NOT BUY",
@@ -2221,7 +2221,7 @@
           "amazon_query": "ThinkFun+Gravity+Maze+Marble+Run",
           "msrp": 24.99,
           "avg_90d_price": 0.0,
-          "current_price": 18.03,
+          "current_price": 19.97,
           "clip_coupon_amount": 0.0,
           "strike_price": 19.5,
           "all_time_low": 0.0,
@@ -2240,15 +2240,15 @@
             17.49,
             19.97,
             17.49,
-            18.03
+            19.97
           ],
           "scout_notes": "Brilliant solo/co-op spatial logic tower puzzle for 8+ year olds.",
-          "effective_price": 18.03,
-          "unit_effective_price": 0.3,
-          "discount_pct_off_msrp": 28,
-          "deal_grade_code": "STRIKE",
-          "deal_grade_label": "\u2705 AT STRIKE TARGET (-28%)",
-          "is_below_strike": true,
+          "effective_price": 19.97,
+          "unit_effective_price": 0.33,
+          "discount_pct_off_msrp": 20,
+          "deal_grade_code": "WAIT",
+          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
+          "is_below_strike": false,
           "amazon_url": "https://www.amazon.com/dp/B00IUAAK2A?psc=1",
           "product_url": "https://www.amazon.com/dp/B00IUAAK2A?psc=1",
           "site_name": "Amazon",
@@ -2350,18 +2350,7 @@
       ]
     }
   ],
-  "alerts": [
-    {
-      "id": 1,
-      "option_id": 20,
-      "option_title": "ThinkFun Gravity Maze Falling Marble Logic Maze Game (60 Challenges, Ages 8+)",
-      "effective_price": 18.03,
-      "strike_price": 19.5,
-      "channel": "local_inbox",
-      "status": "logged_locally",
-      "created_at": "2026-12-05T23:50:30.555332+00:00"
-    }
-  ],
+  "alerts": [],
   "image_map": {
     "1": "images/products/spatula_mercer.jpg",
     "spatula_mercer": "images/products/spatula_mercer.jpg",
